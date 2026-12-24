@@ -49,7 +49,7 @@ variables:
 - name: Service.Blogs.NameKebabCase
   value: 'codebuilddeploy-blogs'
 - name: Service.Blogs.Version
-  value: 1.1.105
+  value: 1.1.106
 
 - name: Service.Identity.NameKebabCase
   value: 'codebuilddeploy-identity'
@@ -59,7 +59,7 @@ variables:
 - name: Service.Web.NameKebabCase
   value: 'codebuilddeploy-web'
 - name: Service.Web.Version
-  value: 1.1.114
+  value: 1.1.115
 
 name: $[variables['Build.Number']]
 
