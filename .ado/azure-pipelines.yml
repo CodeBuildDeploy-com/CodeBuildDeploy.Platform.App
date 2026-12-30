@@ -59,7 +59,7 @@ variables:
 - name: Service.Web.NameKebabCase
   value: 'codebuilddeploy-web'
 - name: Service.Web.Version
-  value: 1.1.144
+  value: 1.1.145
 
 name: $[variables['Build.Number']]
 
